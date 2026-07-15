@@ -1,0 +1,22 @@
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.env
+.env.local
+.vercel/
+dist/
+
+# Build/artefatos locais
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+collector/.cache/
+.venv/
+
+# DADOS COLETADOS — contêm nomes de pessoas/empresas. NUNCA versionar.
+# São gerados localmente a partir das fontes públicas (rode o coletor).
+frontend/public/data/
+*.json.enc
+!frontend/package.json
+!frontend/package-lock.json
+!frontend/tsconfig.json

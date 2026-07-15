@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1280px; height: 640px; }
+  body {
+    background:
+      radial-gradient(1100px 600px at 78% -10%, rgba(200,16,46,.18), transparent 60%),
+      radial-gradient(900px 500px at 10% 120%, rgba(226,177,0,.12), transparent 55%),
+      #0B0B0C;
+    color: #F7F3EC;
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    position: relative;
+    overflow: hidden;
+  }
+  /* trama sutil de linhas (papel/ledger) */
+  .grid {
+    position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(247,243,236,.04) 1px, transparent 1px);
+    background-size: 100% 46px;
+    mask-image: linear-gradient(180deg, transparent, #000 30%, #000 70%, transparent);
+  }
+  .wrap { position: relative; height: 100%; padding: 52px 84px; display: flex; flex-direction: column; justify-content: space-between; }
+  .top { display: flex; align-items: center; gap: 18px; }
+  .brand { font-size: 19px; letter-spacing: .32em; text-transform: uppercase; color: rgba(247,243,236,.62); font-weight: 600; }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 88px; line-height: .95; font-weight: 700; letter-spacing: -.02em;
+    margin-top: 18px;
+  }
+  h1 .cult { color: #E2B100; font-style: italic; }
+  .tag {
+    font-family: Georgia, serif; font-size: 27px; line-height: 1.28;
+    color: rgba(247,243,236,.82); margin-top: 22px; max-width: 900px;
+  }
+  .rule { width: 128px; height: 4px; background: #C8102E; border-radius: 3px; margin-top: 24px; }
+  .chips { display: flex; gap: 12px; flex-wrap: wrap; }
+  .chip {
+    border: 1px solid rgba(247,243,236,.18); border-radius: 999px;
+    padding: 9px 18px; font-size: 17px; color: rgba(247,243,236,.86);
+    letter-spacing: .01em; background: rgba(247,243,236,.04);
+  }
+  .chip.k { border-color: rgba(226,177,0,.5); color: #E2B100; }
+  .foot { display: flex; align-items: center; justify-content: space-between; }
+  .foot .by { font-size: 17px; color: rgba(247,243,236,.5); letter-spacing: .04em; }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div>
+      <div class="top">
+        <svg width="72" height="72" viewBox="0 0 120 120" role="img" aria-label="logo">
+          <path d="M88 33 A36 36 0 1 0 88 87" fill="none" stroke="#C8102E" stroke-width="13" stroke-linecap="round" />
+          <path d="M88 33 q 7 -5 13 2" fill="none" stroke="#C8102E" stroke-width="9" stroke-linecap="round" />
+          <rect x="44" y="40" width="44" height="11" rx="5.5" fill="#E2B100" />
+          <rect x="60.5" y="44" width="11" height="40" rx="5.5" fill="#1B3A8B" />
+          <circle cx="66" cy="46" r="4" fill="#F7F3EC" />
+        </svg>
+        <div class="brand">Portal Transparência Cultural</div>
+      </div>
+      <h1>Transparência<br><span class="cult">Cultural</span> do Brasil</h1>
+      <div class="tag">A cultura é pública. A fiscalização também.<br>Fiscalização cidadã dos gastos públicos com cultura — dado aberto, fonte linkada.</div>
+      <div class="rule"></div>
+    </div>
+    <div>
+      <div class="chips">
+        <div class="chip">PNCP · SICONFI · Portal da Transparência</div>
+        <div class="chip">Next.js · Python</div>
+        <div class="chip k">Código aberto · AGPL-3.0</div>
+      </div>
+      <div class="foot" style="margin-top:26px">
+        <div class="by">Iniciado no Maranhão · 10Dobro Prod</div>
+        <div class="by">indício, não acusação — a apurar pelos órgãos de controle</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
